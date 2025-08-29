@@ -1,0 +1,2 @@
+⚠️ Possíveis segredos encontrados:
+- ./app/config.js -> 2 achados: ['API_KEY', 'SECRET']
